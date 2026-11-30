@@ -43,4 +43,4 @@ The cleaned dataset is saved as `cleaned_data.csv`.
 - Model evaluation
 
 ## Author
-Anisa
+Anisa Zaib
